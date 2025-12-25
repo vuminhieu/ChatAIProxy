@@ -1,0 +1,47 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# IDE
+.vscode/
+.idea/
+/docs/
+/tests/
+/scripts/
+/plans/
+/guide/
+/.claude/
+*.swp
+*.swo
+*~
+/CLIProxyAPI/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+*.env.local
+
+# Auth tokens
+core-CLIProxyAPI/auths/
+
+# Build outputs
+core-CLIProxyAPI/server
+web/dist/
+
+# Dependencies
+node_modules/
